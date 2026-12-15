@@ -1,5 +1,15 @@
 # Teórico de Builds PoE 2
 
+## Instalação no ChatGPT
+
+1. [Baixe o ZIP do plugin v0.2.0](https://github.com/tonbarbosa/Plugin-de-poe-2/raw/refs/heads/main/poe2-build-theorist-v0.2.0.zip).
+2. Abra o ChatGPT na web e vá a **Plugins → Adicionar ZIP**.
+3. Selecione o arquivo ZIP baixado e conclua a importação.
+
+A importação cria uma cópia independente e não recebe automaticamente as próximas atualizações do GitHub. Para atualizar, baixe e importe a versão mais recente.
+
+## Sobre o plugin
+
 Plugin para ajudar a planejar, comparar e revisar builds de Path of Exile 2, considerando árvore passiva, skills, gemas de suporte, ascendências, equipamentos e crafting.
 
 ## Conteúdo
